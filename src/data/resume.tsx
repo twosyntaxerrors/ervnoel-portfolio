@@ -219,7 +219,7 @@ export const DATA = {
 
     {
       title: "Nanobeasts – Gamified Fitness App",
-      href: "",
+      href: "https://apps.apple.com/app/id6794927950",
       dates: "October 2026",
       active: true,
       description:
@@ -229,7 +229,13 @@ export const DATA = {
         "Expo",
         "TypeScript",
       ],
-      links: [],
+      links: [
+        {
+          type: "App Store",
+          href: "https://apps.apple.com/app/id6794927950",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
       image: "",
       video:
         "/nanobeasts-product-demo.mp4",
