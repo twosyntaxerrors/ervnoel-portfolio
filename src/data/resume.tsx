@@ -432,7 +432,7 @@ export const DATA = {
 
     {
       title: "Erv Noel Beat Store",
-      href: "https://www.ervnoel.com",
+      href: "https://ervnoelproduction.beatstars.com/",
       dates: "Jan 2018 - Present",
       active: true,
       description:
@@ -443,8 +443,8 @@ export const DATA = {
       ],
       links: [
         {
-          type: "Website",
-          href: "https://www.ervnoel.com",
+          type: "BeatStars",
+          href: "https://ervnoelproduction.beatstars.com/",
           icon: <Icons.globe className="size-3" />,
         },
       ],

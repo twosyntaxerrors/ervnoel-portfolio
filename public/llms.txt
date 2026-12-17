@@ -17,7 +17,7 @@ Erv Noel is a multidisciplinary professional with a Bachelor's in Information Sc
 - [Loopgen.ai](https://github.com/twosyntaxerrors/loopgen-nextjs): Web app for music producers to generate drum loops and SFX using neural networks
 - [Face To Many AI](https://github.com/twosyntaxerrors/face-to-many-nextjs-interface): Frontend UI using ML to transform user images based on selected styles
 - [Stable Diffusion LoRA Training Guide](https://docs.google.com/document/d/1FrlKikJJtx9e0tOaYx3h_k9P6d31PQZp): Documentation on training low-rank adaptation models
-- [Erv Noel Beat Store](https://www.ervnoel.com): Music production website selling beats, graphic design, and mixing services
+- [Erv Noel Beat Store](https://ervnoelproduction.beatstars.com/): Music production website selling beats, graphic design, and mixing services
 
 ## Tech Stack
 
