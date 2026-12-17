@@ -225,9 +225,8 @@ export const DATA = {
       description:
         "Nanobeasts is a gamified fitness app for walking where you raise, grow, and evolve virtual creatures by consistently hitting your daily step goals, inspired by Tamagotchi and Pokémon.",
       technologies: [
+        "Swift",
         "React Native",
-        "Expo",
-        "TypeScript",
       ],
       links: [
         {
