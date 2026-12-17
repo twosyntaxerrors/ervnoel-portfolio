@@ -229,7 +229,13 @@ export const DATA = {
         "Expo",
         "TypeScript",
       ],
-      links: [],
+      links: [
+        {
+          type: "View on the App Store",
+          href: "https://apps.apple.com/us/app/nanobeasts-step-counter/id6794927950",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
       image: "",
       video:
         "/nanobeasts-product-demo.mp4",
